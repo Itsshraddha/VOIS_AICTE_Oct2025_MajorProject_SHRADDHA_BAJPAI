@@ -127,7 +127,7 @@ Frontend Engineer | Data & AI Enthusiast
   <img src="https://img.shields.io/badge/GitHub-Shraddha Bajpai-black?logo=github" /> 
 </a> <a href="mailto:shraddhabajpai90@gmail.com"> 
   <img src="https://img.shields.io/badge/Email-Contact-blue?logo=gmail" /> 
-</a> <a href="https://www.linkedin.com/in/shraddhabajpai-/"> 
+</a> <a href="https://www.linkedin.com/in/shraddha-bajpai-/"> 
   <img src="https://img.shields.io/badge/LinkedIn-Connect-informational?logo=linkedin" />
 </a> </p>
 
